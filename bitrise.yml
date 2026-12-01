@@ -70,4 +70,11 @@ workflows:
             echo "✅ All 4 tests PASSED!"
 
             echo "=========================================="
-    - slack@4: {}
+    - slack@4:
+        inputs:
+        - workspace_slack_integration_id: d9a1c344-85d4-4845-b71a-215a4e61da8d
+        - channel: "@Ágoston"
+        - pretext: "🚀 Build #$BITRISE_BUILD_NUMBER finished!"
+        - text: |-
+            🚀 Build #$BITRISE_BUILD_NUMBER finished!
+            View it: $BITRISE_BUILD_URL
